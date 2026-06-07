@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr" data-title-key="brand.name">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SC 2.4.2 A — Titre de page descriptif -->
+  <title>Peluches &amp; Compagnie — Boutique de peluches artisanales</title>
+  <meta name="description" content="Découvrez Peluches &amp; Compagnie, votre boutique artisanale de peluches douces et moelleuses à Paris. Lion, perroquet, lapin et bien d'autres.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- SC 2.4.1 A — Lien d'évitement -->
+  <a href="#main-content" class="skip-link" data-i18n="skip.main">Aller au contenu principal</a>
+
+  <!-- ================================================
+       EN-TÊTE DU SITE
+       SC 1.3.1 A  — Rôle landmark banner
+       SC 2.4.6 AA — En-têtes descriptifs
+       ================================================ -->
+  <header class="site-header" role="banner">
+    <div class="container">
+
+      <!-- Logo -->
+      <a href="index.html" class="site-logo" aria-label="Peluches &amp; Compagnie — Retour à l'accueil">
+        <span class="logo-icon" aria-hidden="true">🧸</span>
+        <span data-i18n="brand.name">Peluches &amp; Compagnie</span>
+      </a>
+
+      <!-- SC 1.3.1 A — Rôle landmark nav -->
+      <nav class="main-nav"
+           aria-label="Navigation principale"
+           data-i18n-aria-label="nav.label">
+        <ul class="nav-list" role="list">
+          <li><a href="index.html"        class="nav-link" aria-current="page" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="produits.html"     class="nav-link" data-i18n="nav.products">Nos Peluches</a></li>
+          <li><a href="produit-lion.html" class="nav-link" data-i18n="nav.lion">Léo le Lion</a></li>
+          <li><a href="contact.html"      class="nav-link" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- SC 3.1.1 A — Sélecteur de langue -->
+      <div class="lang-switcher"
+           role="group"
+           aria-label="Changer la langue"
+           data-i18n-aria-label="lang.label">
+        <button class="lang-btn" data-lang="fr" aria-pressed="true"  data-i18n="lang.fr">FR</button>
+        <button class="lang-btn" data-lang="en" aria-pressed="false" data-i18n="lang.en">EN</button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ================================================
+       CONTENU PRINCIPAL
+       ================================================ -->
+  <main id="main-content" tabindex="-1">
+
+    <!-- ============================================
+         CARROUSEL
+         SC 2.2.2 A  — Pause / Stop / Masquer
+         SC 2.1.1 A  — Navigable au clavier
+         SC 4.1.3 AA — Région live pour le statut
+         ============================================ -->
+    <section class="carousel-section"
+             aria-label="Peluches en vedette"
+             data-i18n-aria-label="carousel.label">
+      <div class="container">
+
+        <!-- Région live pour l'annonce du statut — SC 4.1.3 AA -->
+        <div id="carousel-status"
+             role="status"
+             aria-live="polite"
+             aria-atomic="true"
+             class="sr-only"></div>
+
+        <!-- Carrousel — data-carousel active le script -->
+        <div class="carousel" data-carousel aria-roledescription="carousel">
+          <div class="carousel-track" aria-live="off">
+
+            <!-- Diapositive 1 — Lion -->
+            <article class="carousel-slide"
+                     aria-roledescription="slide"
+                     aria-label="Léo le Lion"
+                     data-i18n-aria-label="slide.lion.title">
+              <!-- SC 1.1.1 A — alt descriptif -->
+              <img class="carousel-slide-img"
+                   src="https://placehold.co/400x400/F9D857/5D4037?text=Leo+le+Lion"
+                   alt="Peluche lion dorée avec grande crinière rousse, assise, mesurant 35 cm de hauteur"
+                   data-i18n-alt="slide.lion.img.alt"
+                   width="400" height="400"
+                   loading="eager">
+              <div class="carousel-slide-content">
+                <h2 class="carousel-slide-title" data-i18n="slide.lion.title">Léo le Lion</h2>
+                <p  class="carousel-slide-desc"  data-i18n="slide.lion.desc">Une peluche lion majestueuse avec une crinière dorée soyeuse. Idéale dès 3 ans.</p>
+                <!-- SC 1.4.1 — prix en texte, pas seulement visuel -->
+                <p  class="carousel-slide-price">
+                  <span class="sr-only">Prix :</span>
+                  <span data-i18n="slide.lion.price">24,99&nbsp;€</span>
+                </p>
+                <!-- SC 2.4.4 A — texte du lien descriptif -->
+                <a href="produit-lion.html"
+                   class="carousel-slide-cta"
+                   data-i18n="slide.lion.cta">Voir Léo le Lion</a>
+              </div>
+            </article>
+
+            <!-- Diapositive 2 — Perroquet -->
+            <article class="carousel-slide"
+                     aria-roledescription="slide"
+                     aria-label="Kiwi le Perroquet"
+                     data-i18n-aria-label="slide.parrot.title"
+                     aria-hidden="true">
+              <img class="carousel-slide-img"
+                   src="https://placehold.co/400x400/4CAF50/FFFFFF?text=Kiwi+le+Perroquet"
+                   alt="Peluche perroquet aux plumes vertes, rouges et bleues, perché sur un bâton de bois"
+                   data-i18n-alt="slide.parrot.img.alt"
+                   width="400" height="400"
+                   loading="lazy">
+              <div class="carousel-slide-content">
+                <h2 class="carousel-slide-title" data-i18n="slide.parrot.title">Kiwi le Perroquet</h2>
+                <p  class="carousel-slide-desc"  data-i18n="slide.parrot.desc">Un perroquet coloré et bavard — en version silencieuse ! Plumes douces multicolores.</p>
+                <p  class="carousel-slide-price">
+                  <span class="sr-only">Prix :</span>
+                  <span data-i18n="slide.parrot.price">19,99&nbsp;€</span>
+                </p>
+                <a href="produits.html"
+                   class="carousel-slide-cta"
+                   tabindex="-1"
+                   data-i18n="slide.parrot.cta">Voir Kiwi le Perroquet</a>
+              </div>
+            </article>
+
+            <!-- Diapositive 3 — Lapin -->
+            <article class="carousel-slide"
+                     aria-roledescription="slide"
+                     aria-label="Bébé Lapin"
+                     data-i18n-aria-label="slide.rabbit.title"
+                     aria-hidden="true">
+              <img class="carousel-slide-img"
+                   src="https://placehold.co/400x400/F8BBD0/880E4F?text=Bebe+Lapin"
+                   alt="Peluche lapin blanc avec de longues oreilles roses, nez brodé marron, assis"
+                   data-i18n-alt="slide.rabbit.img.alt"
+                   width="400" height="400"
+                   loading="lazy">
+              <div class="carousel-slide-content">
+                <h2 class="carousel-slide-title" data-i18n="slide.rabbit.title">Bébé Lapin</h2>
+                <p  class="carousel-slide-desc"  data-i18n="slide.rabbit.desc">Un adorable lapin tout doux, avec de longues oreilles en velours rose. Parfait pour bébé.</p>
+                <p  class="carousel-slide-price">
+                  <span class="sr-only">Prix :</span>
+                  <span data-i18n="slide.rabbit.price">18,99&nbsp;€</span>
+                </p>
+                <a href="produits.html"
+                   class="carousel-slide-cta"
+                   tabindex="-1"
+                   data-i18n="slide.rabbit.cta">Voir Bébé Lapin</a>
+              </div>
+            </article>
+
+          </div><!-- /carousel-track -->
+        </div><!-- /carousel -->
+
+        <!-- Contrôles du carrousel -->
+        <div class="carousel-controls">
+          <button id="carousel-prev"
+                  class="carousel-btn"
+                  aria-label="Produit précédent"
+                  data-i18n-aria-label="carousel.prev"
+                  type="button">&#9664;</button>
+
+          <div id="carousel-dots" class="carousel-dots" aria-label="Navigation par diapositive"></div>
+
+          <button id="carousel-pause"
+                  class="carousel-pause-btn"
+                  aria-label="Mettre en pause le défilement automatique"
+                  data-i18n-aria-label="carousel.pause"
+                  type="button">&#9646;&#9646;</button>
+
+          <button id="carousel-next"
+                  class="carousel-btn"
+                  aria-label="Produit suivant"
+                  data-i18n-aria-label="carousel.next"
+                  type="button">&#9654;</button>
+        </div>
+
+      </div>
+    </section><!-- /carrousel -->
+
+    <!-- ============================================
+         SECTION BOUTIQUE PHYSIQUE
+         SC 1.1.1 A  — alt descriptif de l'image
+         SC 1.3.1 A  — structure sémantique
+         ============================================ -->
+    <section class="store-section"
+             aria-label="Notre boutique physique"
+             data-i18n-aria-label="store.section.label">
+      <div class="container">
+
+        <!-- SC 1.1.1 A — description détaillée de l'image -->
+        <img class="store-section-img"
+             src="https://placehold.co/800x500/FFF3E0/9B2335?text=Boutique+Peluches+%26+Compagnie"
+             alt="Intérieur de la boutique Peluches &amp; Compagnie : rayons en bois colorés remplis de peluches variées, éclairage chaleureux"
+             data-i18n-alt="store.img.alt"
+             width="800" height="500"
+             loading="lazy">
+
+        <div class="store-section-content">
+          <!-- SC 2.4.6 AA — titre descriptif -->
+          <h2 class="store-section-title" data-i18n="store.title">Venez nous rendre visite</h2>
+          <p  class="store-section-desc"  data-i18n="store.desc">Notre boutique parisienne vous accueille du lundi au samedi.</p>
+
+          <!-- SC 1.3.1 A — liste de définitions pour les infos pratiques -->
+          <dl class="store-info">
+            <dt data-i18n="store.address.label">Adresse</dt>
+            <dd data-i18n="footer.address">12 rue des Peluches, 75001 Paris, France</dd>
+            <dt data-i18n="footer.links.title">Horaires</dt>
+            <dd data-i18n="footer.hours">Lun–Sam : 10h–19h</dd>
+            <dt data-i18n="store.phone.label">Téléphone</dt>
+            <dd>
+              <!-- SC 2.4.4 A — texte du lien descriptif -->
+              <a href="tel:+33123456789"
+                 class="footer-link"
+                 data-i18n="footer.phone">+33 1 23 45 67 89</a>
+            </dd>
+          </dl>
+
+          <a href="produits.html" class="store-cta" data-i18n="store.cta">Voir nos produits</a>
+        </div>
+
+      </div>
+    </section>
+
+  </main><!-- /main -->
+
+  <!-- ================================================
+       PIED DE PAGE
+       SC 1.3.1 A — Rôle landmark contentinfo
+       ================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+
+      <div>
+        <h2 class="footer-heading" data-i18n="footer.address.title">Notre Boutique</h2>
+        <address class="footer-address">
+          <span data-i18n="footer.address">12 rue des Peluches, 75001 Paris, France</span><br>
+          <a href="tel:+33123456789"
+             class="footer-link"
+             data-i18n="footer.phone">+33 1 23 45 67 89</a><br>
+          <a href="mailto:bonjour@peluches-compagnie.fr"
+             class="footer-link"
+             data-i18n="footer.email">bonjour@peluches-compagnie.fr</a>
+        </address>
+        <p style="margin-top:.5rem;font-size:.875rem;color:#B0B0B0;" data-i18n="footer.hours">Lun–Sam : 10h–19h</p>
+      </div>
+
+      <div>
+        <h2 class="footer-heading" data-i18n="footer.links.title">Liens Rapides</h2>
+        <nav aria-label="Navigation du pied de page"
+             data-i18n-aria-label="footer.nav.label">
+          <ul class="footer-nav-list" role="list">
+            <li><a href="index.html"        class="footer-link" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="produits.html"     class="footer-link" data-i18n="nav.products">Nos Peluches</a></li>
+            <li><a href="produit-lion.html" class="footer-link" data-i18n="nav.lion">Léo le Lion</a></li>
+            <li><a href="contact.html"      class="footer-link" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+    </div>
+    <div class="container">
+      <p class="footer-bottom" data-i18n="footer.copyright">© 2025 Peluches &amp; Compagnie. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
